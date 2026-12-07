@@ -4,6 +4,8 @@ Reversi Game for MORI-I
 
 MORI-I REVERSIは、ForestDesign MORI-IとILI9341タッチディスプレイを組み合わせ、**ILI9341が組込み機器のユーザーインターフェースとして実用可能かを評価するために開発したデモアプリケーション**です。
 
+MORI-I 森壱式 → (https://github.com/Yoshiharu1962/ForestDesign-Mori-1)
+
 ## 開発目的
 
 最初の評価では、ILI9341による画面表示とXPT2046によるタッチ入力を組み合わせ、簡単なお絵かきデモを作成しました。
