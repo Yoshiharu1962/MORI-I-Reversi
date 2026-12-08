@@ -103,6 +103,12 @@ const Rect BUTTON_CAL   = {236, 206, 80, 28};
 constexpr int CAL_MARGIN   = 20;
 constexpr int MIN_PRESSURE = 200;
 
+// Hold the touch panel during startup to force calibration.
+constexpr uint32_t FORCE_CAL_HOLD_MS = 2000;
+
+// Maximum time to wait for touch release.
+constexpr uint32_t FORCE_CAL_RELEASE_TIMEOUT_MS = 5000;
+
 int rawXMin = 0;
 int rawXMax = 0;
 int rawYMin = 0;
@@ -249,6 +255,99 @@ void drawCalibrationTarget(
     y + 14,
     ILI9341_YELLOW
   );
+}
+
+bool startupForceCalibrationRequested()
+{
+    // Allow the touch controller and IRQ signal to settle.
+    delay(100);
+
+    // A force-calibration request must already be active
+    // when this check begins.
+    if (!touch.touched()) {
+        return false;
+    }
+
+    uint32_t holdStart = millis();
+
+    while (millis() - holdStart < FORCE_CAL_HOLD_MS) {
+        if (!touch.touched()) {
+            return false;
+        }
+
+        TS_Point point = touch.getPoint();
+
+        if (point.z < MIN_PRESSURE) {
+            return false;
+        }
+
+        delay(20);
+    }
+
+    Serial.println(
+        "Startup touch held for 2 seconds."
+    );
+
+    Serial.println(
+        "Forced calibration requested."
+    );
+
+    return true;
+}
+
+bool waitForStartupTouchRelease()
+{
+    tft.fillScreen(ILI9341_BLACK);
+
+    tft.setTextColor(ILI9341_YELLOW);
+    tft.setTextSize(2);
+
+    tft.setCursor(65, 85);
+    tft.print("FORCE CALIBRATION");
+
+    tft.setTextColor(ILI9341_WHITE);
+
+    tft.setCursor(72, 125);
+    tft.print("RELEASE TOUCH");
+
+    uint32_t releaseStart = millis();
+
+    while (touch.touched()) {
+        if (
+            millis() - releaseStart >=
+            FORCE_CAL_RELEASE_TIMEOUT_MS
+        ) {
+            tft.fillScreen(ILI9341_BLACK);
+
+            tft.setTextColor(ILI9341_RED);
+            tft.setTextSize(2);
+
+            tft.setCursor(50, 90);
+            tft.print("TOUCH INPUT ERROR");
+
+            tft.setTextColor(ILI9341_WHITE);
+            tft.setTextSize(1);
+
+            tft.setCursor(48, 130);
+            tft.print("Touch remains active.");
+
+            Serial.println(
+                "Touch release timeout."
+            );
+
+            Serial.println(
+                "Touch panel or touch input may be faulty."
+            );
+
+            return false;
+        }
+
+        delay(10);
+    }
+
+    delay(300);
+
+    return true;
 }
 
 TS_Point readStableTouch()
@@ -1657,10 +1756,25 @@ void setup()
   touch.begin(displaySPI);
   touch.setRotation(1);
 
-  calibrated = loadCalibration();
+  bool forceCalibration =
+    startupForceCalibrationRequested();
 
-  if (!calibrated) {
-    calibrateTouch();
+  if (forceCalibration) {
+    if (!waitForStartupTouchRelease()) {
+      // Touch input remains active.
+      // Calibration cannot be performed safely.
+      while (true) {
+          delay(1000);
+      }
+  }
+  calibrateTouch();
+  }
+  else {
+      calibrated = loadCalibration();
+
+      if (!calibrated) {
+          calibrateTouch();
+     }
   }
 
   initializeGame();
