@@ -1593,9 +1593,44 @@ void finishComGame(
       ILI9341_YELLOW,
       3000);
   }
+  // -------------------------------------------------
+  // Close only the COM game session.
+  //
+  // Keep ESP-NOW active so that another COM opponent
+  // can be discovered later.
+  //
+  // The final board position is intentionally kept.
+  // -------------------------------------------------
+
+  comLinked = false;
+  comLocalPlayer = EMPTY;
+  comMoveInProgress = false;
+  comConsecutivePasses = 0;
+
+  clearComReceiveFlags();
+
+  memset(
+    comPeerMac,
+    0,
+    sizeof(comPeerMac)
+  );
+
+  comOfferAvailable = false;
+
+  comState = COM_IDLE;
+
+  Serial.println();
+  Serial.println(
+    "COM game session closed."
+  );
+
+  Serial.println(
+    "Normal panel operation restored."
+  );
 
   drawFullScreen();
 }
+
 
 void establishComLink(int8_t localPlayer) {
   comLocalPlayer = localPlayer;
