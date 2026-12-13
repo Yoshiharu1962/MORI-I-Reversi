@@ -1,0 +1,571 @@
+[0 00:00:13.234] COM waiting unit detected: 80:45:6B:36:2D:08
+[0 00:00:13.500] COM waiting unit detected: 80:45:6B:36:2D:08
+[0 00:00:13.750] COM waiting unit detected: 80:45:6B:36:2D:08
+[0 00:00:14.000] COM waiting unit detected: 80:45:6B:36:2D:08
+[0 00:00:14.250] COM waiting unit detected: 80:45:6B:36:2D:08
+[0 00:00:14.516] COM waiting unit detected: 80:45:6B:36:2D:08
+[0 00:00:14.578] Touch X=283 Y=219
+[0 00:00:14.672] 
+[0 00:00:14.672] === COM CONNECTING ===
+[0 00:00:14.672] Waiting unit MAC: 80:45:6B:36:2D:08
+[0 00:00:14.672] ESP-NOW JOIN sent.
+[0 00:00:14.687] 
+[0 00:00:14.687] COM ACCEPT received.
+[0 00:00:14.687] 
+[0 00:00:14.687] === COM LINK CONNECTED ===
+[0 00:00:14.687] Local player: WHITE
+[0 00:00:14.687] Peer MAC: 80:45:6B:36:2D:08
+[0 00:00:15.891] COM link ready. First MOVE test will start.
+[0 00:00:16.812] 
+[0 00:00:16.812] === COM MOVE RECEIVED ===
+[0 00:00:16.812] Sender MAC: 80:45:6B:36:2D:08
+[0 00:00:16.812] Move number : 1
+[0 00:00:16.812] Move : row=3 col=2
+[0 00:00:16.937] COM MOVE #1 applied to local board.
+[0 00:00:17.562] 
+[0 00:00:17.562] === COM LOCAL MOVE ===
+[0 00:00:17.562] Player: WHITE
+[0 00:00:17.844] Best move candidates : 1
+[0 00:00:17.844] Selected candidate   : 1
+[0 00:00:17.844] Move number : 2
+[0 00:00:17.844] Move : row=2 col=2
+[0 00:00:17.844] Score : 17
+[0 00:00:17.844] Nodes : 908
+[0 00:00:17.844] Thinking ms : 276
+[0 00:00:17.953] COM MOVE sent: moveNo=2 row=2 col=2
+[0 00:00:17.953] COM MOVE #2 applied and transmitted.
+[0 00:00:18.953] 
+[0 00:00:18.953] === COM MOVE RECEIVED ===
+[0 00:00:18.953] Sender MAC: 80:45:6B:36:2D:08
+[0 00:00:18.953] Move number : 3
+[0 00:00:18.953] Move : row=1 col=2
+[0 00:00:19.078] COM MOVE #3 applied to local board.
+[0 00:00:19.687] 
+[0 00:00:19.703] === COM LOCAL MOVE ===
+[0 00:00:19.703] Player: WHITE
+[0 00:00:20.312] Best move candidates : 1
+[0 00:00:20.312] Selected candidate   : 1
+[0 00:00:20.312] Move number : 4
+[0 00:00:20.328] Move : row=4 col=2
+[0 00:00:20.328] Score : 21
+[0 00:00:20.328] Nodes : 2225
+[0 00:00:20.328] Thinking ms : 627
+[0 00:00:20.437] COM MOVE sent: moveNo=4 row=4 col=2
+[0 00:00:20.437] COM MOVE #4 applied and transmitted.
+[0 00:00:21.437] 
+[0 00:00:21.437] === COM MOVE RECEIVED ===
+[0 00:00:21.437] Sender MAC: 80:45:6B:36:2D:08
+[0 00:00:21.437] Move number : 5
+[0 00:00:21.437] Move : row=5 col=2
+[0 00:00:21.547] COM MOVE #5 applied to local board.
+[0 00:00:22.172] 
+[0 00:00:22.172] === COM LOCAL MOVE ===
+[0 00:00:22.172] Player: WHITE
+[0 00:00:23.094] Best move candidates : 1
+[0 00:00:23.094] Selected candidate   : 1
+[0 00:00:23.094] Move number : 6
+[0 00:00:23.094] Move : row=4 col=1
+[0 00:00:23.094] Score : 35
+[0 00:00:23.094] Nodes : 3359
+[0 00:00:23.094] Thinking ms : 916
+[0 00:00:23.219] COM MOVE sent: moveNo=6 row=4 col=1
+[0 00:00:23.219] COM MOVE #6 applied and transmitted.
+[0 00:00:24.297] 
+[0 00:00:24.297] === COM MOVE RECEIVED ===
+[0 00:00:24.297] Sender MAC: 80:45:6B:36:2D:08
+[0 00:00:24.297] Move number : 7
+[0 00:00:24.297] Move : row=5 col=5
+[0 00:00:24.422] COM MOVE #7 applied to local board.
+[0 00:00:25.047] 
+[0 00:00:25.047] === COM LOCAL MOVE ===
+[0 00:00:25.047] Player: WHITE
+[0 00:00:26.672] Best move candidates : 1
+[0 00:00:26.672] Selected candidate   : 1
+[0 00:00:26.672] Move number : 8
+[0 00:00:26.672] Move : row=0 col=2
+[0 00:00:26.672] Score : 29
+[0 00:00:26.672] Nodes : 5998
+[0 00:00:26.672] Thinking ms : 1616
+[0 00:00:26.797] COM MOVE sent: moveNo=8 row=0 col=2
+[0 00:00:26.797] COM MOVE #8 applied and transmitted.
+[0 00:00:28.125] 
+[0 00:00:28.125] === COM MOVE RECEIVED ===
+[0 00:00:28.125] Sender MAC: 80:45:6B:36:2D:08
+[0 00:00:28.125] Move number : 9
+[0 00:00:28.125] Move : row=5 col=3
+[0 00:00:28.250] COM MOVE #9 applied to local board.
+[0 00:00:28.875] 
+[0 00:00:28.875] === COM LOCAL MOVE ===
+[0 00:00:28.875] Player: WHITE
+[0 00:00:31.719] Best move candidates : 2
+[0 00:00:31.719] Selected candidate   : 2
+[0 00:00:31.719] Move number : 10
+[0 00:00:31.719] Move : row=6 col=3
+[0 00:00:31.719] Score : 35
+[0 00:00:31.719] Nodes : 11363
+[0 00:00:31.719] Thinking ms : 2834
+[0 00:00:31.844] COM MOVE sent: moveNo=10 row=6 col=3
+[0 00:00:31.844] COM MOVE #10 applied and transmitted.
+[0 00:00:33.250] 
+[0 00:00:33.250] === COM MOVE RECEIVED ===
+[0 00:00:33.250] Sender MAC: 80:45:6B:36:2D:08
+[0 00:00:33.250] Move number : 11
+[0 00:00:33.266] Move : row=4 col=0
+[0 00:00:33.375] COM MOVE #11 applied to local board.
+[0 00:00:34.016] 
+[0 00:00:34.016] === COM LOCAL MOVE ===
+[0 00:00:34.016] Player: WHITE
+[0 00:00:35.656] Best move candidates : 1
+[0 00:00:35.656] Selected candidate   : 1
+[0 00:00:35.656] Move number : 12
+[0 00:00:35.656] Move : row=2 col=3
+[0 00:00:35.656] Score : 36
+[0 00:00:35.656] Nodes : 7103
+[0 00:00:35.656] Thinking ms : 1636
+[0 00:00:35.781] COM MOVE sent: moveNo=12 row=2 col=3
+[0 00:00:35.781] COM MOVE #12 applied and transmitted.
+[0 00:00:37.516] 
+[0 00:00:37.516] === COM MOVE RECEIVED ===
+[0 00:00:37.516] Sender MAC: 80:45:6B:36:2D:08
+[0 00:00:37.516] Move number : 13
+[0 00:00:37.516] Move : row=3 col=1
+[0 00:00:37.656] COM MOVE #13 applied to local board.
+[0 00:00:38.281] 
+[0 00:00:38.281] === COM LOCAL MOVE ===
+[0 00:00:38.281] Player: WHITE
+[0 00:00:40.281] Best move candidates : 1
+[0 00:00:40.281] Selected candidate   : 1
+[0 00:00:40.281] Move number : 14
+[0 00:00:40.281] Move : row=2 col=0
+[0 00:00:40.281] Score : 40
+[0 00:00:40.281] Nodes : 9466
+[0 00:00:40.281] Thinking ms : 2008
+[0 00:00:40.422] COM MOVE sent: moveNo=14 row=2 col=0
+[0 00:00:40.422] COM MOVE #14 applied and transmitted.
+[0 00:00:42.281] 
+[0 00:00:42.281] === COM MOVE RECEIVED ===
+[0 00:00:42.281] Sender MAC: 80:45:6B:36:2D:08
+[0 00:00:42.281] Move number : 15
+[0 00:00:42.281] Move : row=5 col=1
+[0 00:00:42.406] COM MOVE #15 applied to local board.
+[0 00:00:43.031] 
+[0 00:00:43.031] === COM LOCAL MOVE ===
+[0 00:00:43.031] Player: WHITE
+[0 00:00:45.328] Best move candidates : 1
+[0 00:00:45.328] Selected candidate   : 1
+[0 00:00:45.328] Move number : 16
+[0 00:00:45.328] Move : row=2 col=1
+[0 00:00:45.328] Score : 45
+[0 00:00:45.328] Nodes : 11240
+[0 00:00:45.328] Thinking ms : 2292
+[0 00:00:45.469] COM MOVE sent: moveNo=16 row=2 col=1
+[0 00:00:45.469] COM MOVE #16 applied and transmitted.
+[0 00:00:47.234] 
+[0 00:00:47.234] === COM MOVE RECEIVED ===
+[0 00:00:47.234] Sender MAC: 80:45:6B:36:2D:08
+[0 00:00:47.234] Move number : 17
+[0 00:00:47.234] Move : row=5 col=4
+[0 00:00:47.375] COM MOVE #17 applied to local board.
+[0 00:00:48.000] 
+[0 00:00:48.000] === COM LOCAL MOVE ===
+[0 00:00:48.000] Player: WHITE
+[0 00:00:51.766] Best move candidates : 1
+[0 00:00:51.766] Selected candidate   : 1
+[0 00:00:51.766] Move number : 18
+[0 00:00:51.766] Move : row=6 col=4
+[0 00:00:51.766] Score : 51
+[0 00:00:51.766] Nodes : 19232
+[0 00:00:51.766] Thinking ms : 3770
+[0 00:00:51.906] COM MOVE sent: moveNo=18 row=6 col=4
+[0 00:00:51.906] COM MOVE #18 applied and transmitted.
+[0 00:00:54.125] 
+[0 00:00:54.125] === COM MOVE RECEIVED ===
+[0 00:00:54.125] Sender MAC: 80:45:6B:36:2D:08
+[0 00:00:54.125] Move number : 19
+[0 00:00:54.125] Move : row=1 col=3
+[0 00:00:54.266] COM MOVE #19 applied to local board.
+[0 00:00:54.891] 
+[0 00:00:54.891] === COM LOCAL MOVE ===
+[0 00:00:54.891] Player: WHITE
+[0 00:01:01.328] Best move candidates : 1
+[0 00:01:01.328] Selected candidate   : 1
+[0 00:01:01.328] Move number : 20
+[0 00:01:01.328] Move : row=5 col=0
+[0 00:01:01.328] Score : 57
+[0 00:01:01.328] Nodes : 34897
+[0 00:01:01.328] Thinking ms : 6433
+[0 00:01:01.469] COM MOVE sent: moveNo=20 row=5 col=0
+[0 00:01:01.469] COM MOVE #20 applied and transmitted.
+[0 00:01:03.375] 
+[0 00:01:03.375] === COM MOVE RECEIVED ===
+[0 00:01:03.375] Sender MAC: 80:45:6B:36:2D:08
+[0 00:01:03.375] Move number : 21
+[0 00:01:03.375] Move : row=7 col=5
+[0 00:01:03.516] COM MOVE #21 applied to local board.
+[0 00:01:04.141] 
+[0 00:01:04.141] === COM LOCAL MOVE ===
+[0 00:01:04.141] Player: WHITE
+[0 00:01:06.922] Best move candidates : 1
+[0 00:01:06.922] Selected candidate   : 1
+[0 00:01:06.922] Move number : 22
+[0 00:01:06.922] Move : row=3 col=0
+[0 00:01:06.922] Score : 57
+[0 00:01:06.922] Nodes : 15655
+[0 00:01:06.922] Thinking ms : 2783
+[0 00:01:07.062] COM MOVE sent: moveNo=22 row=3 col=0
+[0 00:01:07.062] COM MOVE #22 applied and transmitted.
+[0 00:01:08.562] 
+[0 00:01:08.562] === COM MOVE RECEIVED ===
+[0 00:01:08.562] Sender MAC: 80:45:6B:36:2D:08
+[0 00:01:08.562] Move number : 23
+[0 00:01:08.562] Move : row=7 col=2
+[0 00:01:08.719] COM MOVE #23 applied to local board.
+[0 00:01:09.344] 
+[0 00:01:09.344] === COM LOCAL MOVE ===
+[0 00:01:09.344] Player: WHITE
+[0 00:01:12.031] Best move candidates : 1
+[0 00:01:12.031] Selected candidate   : 1
+[0 00:01:12.031] Move number : 24
+[0 00:01:12.031] Move : row=2 col=4
+[0 00:01:12.031] Score : 81
+[0 00:01:12.031] Nodes : 15696
+[0 00:01:12.031] Thinking ms : 2694
+[0 00:01:12.172] COM MOVE sent: moveNo=24 row=2 col=4
+[0 00:01:12.172] COM MOVE #24 applied and transmitted.
+[0 00:01:13.391] 
+[0 00:01:13.391] === COM MOVE RECEIVED ===
+[0 00:01:13.391] Sender MAC: 80:45:6B:36:2D:08
+[0 00:01:13.391] Move number : 25
+[0 00:01:13.391] Move : row=1 col=1
+[0 00:01:13.531] COM MOVE #25 applied to local board.
+[0 00:01:14.156] 
+[0 00:01:14.156] === COM LOCAL MOVE ===
+[0 00:01:14.156] Player: WHITE
+[0 00:01:16.000] Best move candidates : 1
+[0 00:01:16.000] Selected candidate   : 1
+[0 00:01:16.000] Move number : 26
+[0 00:01:16.000] Move : row=2 col=5
+[0 00:01:16.000] Score : 82
+[0 00:01:16.000] Nodes : 11931
+[0 00:01:16.000] Thinking ms : 1832
+[0 00:01:16.156] COM MOVE sent: moveNo=26 row=2 col=5
+[0 00:01:16.156] COM MOVE #26 applied and transmitted.
+[0 00:01:17.766] 
+[0 00:01:17.766] === COM MOVE RECEIVED ===
+[0 00:01:17.766] Sender MAC: 80:45:6B:36:2D:08
+[0 00:01:17.766] Move number : 27
+[0 00:01:17.766] Move : row=6 col=2
+[0 00:01:17.922] COM MOVE #27 applied to local board.
+[0 00:01:18.547] 
+[0 00:01:18.547] === COM LOCAL MOVE ===
+[0 00:01:18.547] Player: WHITE
+[0 00:01:20.203] Best move candidates : 1
+[0 00:01:20.203] Selected candidate   : 1
+[0 00:01:20.203] Move number : 28
+[0 00:01:20.203] Move : row=4 col=5
+[0 00:01:20.203] Score : 85
+[0 00:01:20.203] Nodes : 11684
+[0 00:01:20.203] Thinking ms : 1659
+[0 00:01:20.344] COM MOVE sent: moveNo=28 row=4 col=5
+[0 00:01:20.344] COM MOVE #28 applied and transmitted.
+[0 00:01:21.844] 
+[0 00:01:21.844] === COM MOVE RECEIVED ===
+[0 00:01:21.844] Sender MAC: 80:45:6B:36:2D:08
+[0 00:01:21.844] Move number : 29
+[0 00:01:21.844] Move : row=1 col=0
+[0 00:01:21.984] COM MOVE #29 applied to local board.
+[0 00:01:22.625] 
+[0 00:01:22.625] === COM LOCAL MOVE ===
+[0 00:01:22.625] Player: WHITE
+[0 00:01:24.922] Best move candidates : 1
+[0 00:01:24.922] Selected candidate   : 1
+[0 00:01:24.922] Move number : 30
+[0 00:01:24.922] Move : row=0 col=0
+[0 00:01:24.922] Score : 77
+[0 00:01:24.922] Nodes : 17221
+[0 00:01:24.922] Thinking ms : 2302
+[0 00:01:25.078] COM MOVE sent: moveNo=30 row=0 col=0
+[0 00:01:25.078] COM MOVE #30 applied and transmitted.
+[0 00:01:26.578] 
+[0 00:01:26.578] === COM MOVE RECEIVED ===
+[0 00:01:26.578] Sender MAC: 80:45:6B:36:2D:08
+[0 00:01:26.578] Move number : 31
+[0 00:01:26.578] Move : row=3 col=5
+[0 00:01:26.734] COM MOVE #31 applied to local board.
+[0 00:01:27.359] 
+[0 00:01:27.359] === COM LOCAL MOVE ===
+[0 00:01:27.359] Player: WHITE
+[0 00:01:29.562] Best move candidates : 1
+[0 00:01:29.562] Selected candidate   : 1
+[0 00:01:29.562] Move number : 32
+[0 00:01:29.578] Move : row=3 col=6
+[0 00:01:29.578] Score : 75
+[0 00:01:29.578] Nodes : 17345
+[0 00:01:29.578] Thinking ms : 2206
+[0 00:01:29.719] COM MOVE sent: moveNo=32 row=3 col=6
+[0 00:01:29.719] COM MOVE #32 applied and transmitted.
+[0 00:01:31.156] 
+[0 00:01:31.156] === COM MOVE RECEIVED ===
+[0 00:01:31.156] Sender MAC: 80:45:6B:36:2D:08
+[0 00:01:31.156] Move number : 33
+[0 00:01:31.156] Move : row=2 col=7
+[0 00:01:31.312] COM MOVE #33 applied to local board.
+[0 00:01:31.937] 
+[0 00:01:31.937] === COM LOCAL MOVE ===
+[0 00:01:31.937] Player: WHITE
+[0 00:01:34.203] Best move candidates : 2
+[0 00:01:34.203] Selected candidate   : 2
+[0 00:01:34.203] Move number : 34
+[0 00:01:34.203] Move : row=5 col=6
+[0 00:01:34.203] Score : 59
+[0 00:01:34.203] Nodes : 18957
+[0 00:01:34.203] Thinking ms : 2260
+[0 00:01:34.359] COM MOVE sent: moveNo=34 row=5 col=6
+[0 00:01:34.359] COM MOVE #34 applied and transmitted.
+[0 00:01:35.703] 
+[0 00:01:35.703] === COM MOVE RECEIVED ===
+[0 00:01:35.703] Sender MAC: 80:45:6B:36:2D:08
+[0 00:01:35.703] Move number : 35
+[0 00:01:35.703] Move : row=2 col=6
+[0 00:01:35.859] COM MOVE #35 applied to local board.
+[0 00:01:36.469] 
+[0 00:01:36.469] === COM LOCAL MOVE ===
+[0 00:01:36.484] Player: WHITE
+[0 00:01:38.062] Best move candidates : 1
+[0 00:01:38.062] Selected candidate   : 1
+[0 00:01:38.062] Move number : 36
+[0 00:01:38.062] Move : row=3 col=7
+[0 00:01:38.062] Score : 54
+[0 00:01:38.062] Nodes : 14671
+[0 00:01:38.062] Thinking ms : 1575
+[0 00:01:38.219] COM MOVE sent: moveNo=36 row=3 col=7
+[0 00:01:38.219] COM MOVE #36 applied and transmitted.
+[0 00:01:39.547] 
+[0 00:01:39.547] === COM MOVE RECEIVED ===
+[0 00:01:39.547] Sender MAC: 80:45:6B:36:2D:08
+[0 00:01:39.547] Move number : 37
+[0 00:01:39.547] Move : row=4 col=6
+[0 00:01:39.703] COM MOVE #37 applied to local board.
+[0 00:01:40.344] 
+[0 00:01:40.344] === COM LOCAL MOVE ===
+[0 00:01:40.344] Player: WHITE
+[0 00:01:41.969] Best move candidates : 1
+[0 00:01:41.969] Selected candidate   : 1
+[0 00:01:41.969] Move number : 38
+[0 00:01:41.969] Move : row=5 col=7
+[0 00:01:41.969] Score : 71
+[0 00:01:41.969] Nodes : 16586
+[0 00:01:41.969] Thinking ms : 1639
+[0 00:01:42.141] COM MOVE sent: moveNo=38 row=5 col=7
+[0 00:01:42.141] COM MOVE #38 applied and transmitted.
+[0 00:01:43.625] 
+[0 00:01:43.625] === COM MOVE RECEIVED ===
+[0 00:01:43.625] Sender MAC: 80:45:6B:36:2D:08
+[0 00:01:43.625] Move number : 39
+[0 00:01:43.625] Move : row=4 col=7
+[0 00:01:43.781] COM MOVE #39 applied to local board.
+[0 00:01:44.422] 
+[0 00:01:44.422] === COM LOCAL MOVE ===
+[0 00:01:44.422] Player: WHITE
+[0 00:01:45.828] Best move candidates : 1
+[0 00:01:45.828] Selected candidate   : 1
+[0 00:01:45.828] Move number : 40
+[0 00:01:45.828] Move : row=1 col=7
+[0 00:01:45.828] Score : 84
+[0 00:01:45.828] Nodes : 15353
+[0 00:01:45.828] Thinking ms : 1414
+[0 00:01:46.000] COM MOVE sent: moveNo=40 row=1 col=7
+[0 00:01:46.000] COM MOVE #40 applied and transmitted.
+[0 00:01:47.312] 
+[0 00:01:47.312] === COM MOVE RECEIVED ===
+[0 00:01:47.312] Sender MAC: 80:45:6B:36:2D:08
+[0 00:01:47.312] Move number : 41
+[0 00:01:47.312] Move : row=6 col=5
+[0 00:01:47.484] COM MOVE #41 applied to local board.
+[0 00:01:48.109] 
+[0 00:01:48.109] === COM LOCAL MOVE ===
+[0 00:01:48.109] Player: WHITE
+[0 00:01:49.328] Best move candidates : 1
+[0 00:01:49.328] Selected candidate   : 1
+[0 00:01:49.328] Move number : 42
+[0 00:01:49.328] Move : row=1 col=4
+[0 00:01:49.328] Score : 301
+[0 00:01:49.328] Nodes : 14325
+[0 00:01:49.328] Thinking ms : 1220
+[0 00:01:49.500] COM MOVE sent: moveNo=42 row=1 col=4
+[0 00:01:49.500] COM MOVE #42 applied and transmitted.
+[0 00:01:50.703] 
+[0 00:01:50.703] === COM MOVE RECEIVED ===
+[0 00:01:50.703] Sender MAC: 80:45:6B:36:2D:08
+[0 00:01:50.703] Move number : 43
+[0 00:01:50.703] Move : row=0 col=4
+[0 00:01:50.875] COM MOVE #43 applied to local board.
+[0 00:01:51.500] 
+[0 00:01:51.500] === COM LOCAL MOVE ===
+[0 00:01:51.500] Player: WHITE
+[0 00:01:52.203] Best move candidates : 1
+[0 00:01:52.203] Selected candidate   : 1
+[0 00:01:52.203] Move number : 44
+[0 00:01:52.203] Move : row=0 col=3
+[0 00:01:52.203] Score : 367
+[0 00:01:52.203] Nodes : 9135
+[0 00:01:52.203] Thinking ms : 697
+[0 00:01:52.375] COM MOVE sent: moveNo=44 row=0 col=3
+[0 00:01:52.375] COM MOVE #44 applied and transmitted.
+[0 00:01:53.453] 
+[0 00:01:53.453] === COM MOVE RECEIVED ===
+[0 00:01:53.453] Sender MAC: 80:45:6B:36:2D:08
+[0 00:01:53.453] Move number : 45
+[0 00:01:53.453] Move : row=0 col=1
+[0 00:01:53.625] COM MOVE #45 applied to local board.
+[0 00:01:54.266] 
+[0 00:01:54.266] === COM LOCAL MOVE ===
+[0 00:01:54.266] Player: WHITE
+[0 00:01:54.516] Best move candidates : 1
+[0 00:01:54.516] Selected candidate   : 1
+[0 00:01:54.516] Move number : 46
+[0 00:01:54.516] Move : row=0 col=5
+[0 00:01:54.516] Score : 361
+[0 00:01:54.516] Nodes : 3737
+[0 00:01:54.516] Thinking ms : 265
+[0 00:01:54.703] COM MOVE sent: moveNo=46 row=0 col=5
+[0 00:01:54.703] COM MOVE #46 applied and transmitted.
+[0 00:01:55.750] 
+[0 00:01:55.750] === COM MOVE RECEIVED ===
+[0 00:01:55.750] Sender MAC: 80:45:6B:36:2D:08
+[0 00:01:55.750] Move number : 47
+[0 00:01:55.750] Move : row=1 col=5
+[0 00:01:55.922] COM MOVE #47 applied to local board.
+[0 00:01:56.547] 
+[0 00:01:56.547] === COM LOCAL MOVE ===
+[0 00:01:56.547] Player: WHITE
+[0 00:01:56.875] Best move candidates : 1
+[0 00:01:56.875] Selected candidate   : 1
+[0 00:01:56.875] Move number : 48
+[0 00:01:56.875] Move : row=1 col=6
+[0 00:01:56.875] Score : 419
+[0 00:01:56.875] Nodes : 4504
+[0 00:01:56.875] Thinking ms : 320
+[0 00:01:57.047] COM MOVE sent: moveNo=48 row=1 col=6
+[0 00:01:57.047] COM MOVE #48 applied and transmitted.
+[0 00:01:58.094] 
+[0 00:01:58.094] === COM MOVE RECEIVED ===
+[0 00:01:58.094] Sender MAC: 80:45:6B:36:2D:08
+[0 00:01:58.094] Move number : 49
+[0 00:01:58.094] Move : row=6 col=1
+[0 00:01:58.281] COM MOVE #49 applied to local board.
+[0 00:01:58.906] 
+[0 00:01:58.906] === COM LOCAL MOVE ===
+[0 00:01:58.906] Player: WHITE
+[0 00:01:59.047] Best move candidates : 1
+[0 00:01:59.047] Selected candidate   : 1
+[0 00:01:59.047] Move number : 50
+[0 00:01:59.047] Move : row=7 col=0
+[0 00:01:59.047] Score : 425
+[0 00:01:59.047] Nodes : 2360
+[0 00:01:59.047] Thinking ms : 147
+[0 00:01:59.234] COM MOVE sent: moveNo=50 row=7 col=0
+[0 00:01:59.234] COM MOVE #50 applied and transmitted.
+[0 00:02:00.266] 
+[0 00:02:00.266] === COM MOVE RECEIVED ===
+[0 00:02:00.266] Sender MAC: 80:45:6B:36:2D:08
+[0 00:02:00.266] Move number : 51
+[0 00:02:00.266] Move : row=7 col=1
+[0 00:02:00.453] COM MOVE #51 applied to local board.
+[0 00:02:01.078] 
+[0 00:02:01.078] === COM LOCAL MOVE ===
+[0 00:02:01.078] Player: WHITE
+[0 00:02:01.141] Best move candidates : 1
+[0 00:02:01.141] Selected candidate   : 1
+[0 00:02:01.141] Move number : 52
+[0 00:02:01.141] Move : row=6 col=0
+[0 00:02:01.141] Score : 336
+[0 00:02:01.141] Nodes : 1071
+[0 00:02:01.141] Thinking ms : 60
+[0 00:02:01.328] COM MOVE sent: moveNo=52 row=6 col=0
+[0 00:02:01.328] COM MOVE #52 applied and transmitted.
+[0 00:02:02.359] 
+[0 00:02:02.359] === COM MOVE RECEIVED ===
+[0 00:02:02.359] Sender MAC: 80:45:6B:36:2D:08
+[0 00:02:02.359] Move number : 53
+[0 00:02:02.359] Move : row=0 col=7
+[0 00:02:02.547] COM MOVE #53 applied to local board.
+[0 00:02:03.172] 
+[0 00:02:03.172] === COM LOCAL MOVE ===
+[0 00:02:03.172] Player: WHITE
+[0 00:02:03.203] Best move candidates : 1
+[0 00:02:03.203] Selected candidate   : 1
+[0 00:02:03.203] Move number : 54
+[0 00:02:03.203] Move : row=7 col=4
+[0 00:02:03.203] Score : 346
+[0 00:02:03.203] Nodes : 538
+[0 00:02:03.203] Thinking ms : 29
+[0 00:02:03.391] COM MOVE sent: moveNo=54 row=7 col=4
+[0 00:02:03.391] COM MOVE #54 applied and transmitted.
+[0 00:02:04.422] 
+[0 00:02:04.422] === COM MOVE RECEIVED ===
+[0 00:02:04.422] Sender MAC: 80:45:6B:36:2D:08
+[0 00:02:04.422] Move number : 55
+[0 00:02:04.422] Move : row=7 col=3
+[0 00:02:04.609] COM MOVE #55 applied to local board.
+[0 00:02:05.234] 
+[0 00:02:05.234] === COM LOCAL MOVE ===
+[0 00:02:05.234] Player: WHITE
+[0 00:02:05.234] Best move candidates : 2
+[0 00:02:05.234] Selected candidate   : 2
+[0 00:02:05.234] Move number : 56
+[0 00:02:05.234] Move : row=7 col=6
+[0 00:02:05.234] Score : 100018
+[0 00:02:05.234] Nodes : 68
+[0 00:02:05.234] Thinking ms : 4
+[0 00:02:05.437] COM MOVE sent: moveNo=56 row=7 col=6
+[0 00:02:05.437] COM MOVE #56 applied and transmitted.
+[0 00:02:06.469] 
+[0 00:02:06.469] === COM MOVE RECEIVED ===
+[0 00:02:06.469] Sender MAC: 80:45:6B:36:2D:08
+[0 00:02:06.469] Move number : 57
+[0 00:02:06.469] Move : row=6 col=7
+[0 00:02:06.656] COM MOVE #57 applied to local board.
+[0 00:02:07.281] 
+[0 00:02:07.281] === COM LOCAL MOVE ===
+[0 00:02:07.281] Player: WHITE
+[0 00:02:07.281] Best move candidates : 1
+[0 00:02:07.281] Selected candidate   : 1
+[0 00:02:07.281] Move number : 58
+[0 00:02:07.281] Move : row=0 col=6
+[0 00:02:07.281] Score : 100018
+[0 00:02:07.281] Nodes : 6
+[0 00:02:07.281] Thinking ms : 1
+[0 00:02:07.484] COM MOVE sent: moveNo=58 row=0 col=6
+[0 00:02:07.484] COM MOVE #58 applied and transmitted.
+[0 00:02:08.531] 
+[0 00:02:08.531] === COM MOVE RECEIVED ===
+[0 00:02:08.531] Sender MAC: 80:45:6B:36:2D:08
+[0 00:02:08.531] Move number : 59
+[0 00:02:08.531] Move : row=6 col=6
+[0 00:02:08.719] COM MOVE #59 applied to local board.
+[0 00:02:09.344] 
+[0 00:02:09.344] === COM LOCAL MOVE ===
+[0 00:02:09.344] Player: WHITE
+[0 00:02:09.344] Best move candidates : 1
+[0 00:02:09.344] Selected candidate   : 1
+[0 00:02:09.344] Move number : 60
+[0 00:02:09.344] Move : row=7 col=7
+[0 00:02:09.344] Score : 100018
+[0 00:02:09.344] Nodes : 1
+[0 00:02:09.359] Thinking ms : 1
+[0 00:02:09.562] COM MOVE sent: moveNo=60 row=7 col=7
+[0 00:02:09.562] COM MOVE #60 applied and transmitted.
+[0 00:02:10.359] 
+[0 00:02:10.359] === COM GAME_END RECEIVED ===
+[0 00:02:10.359] Sender MAC: 80:45:6B:36:2D:08
+[0 00:02:10.359] Final move number: 60
+[0 00:02:10.359] 
+[0 00:02:10.359] === COM GAME OVER ===
+[0 00:02:10.359] Final move number: 60
+[0 00:02:10.359] BLACK: 23
+[0 00:02:10.359] WHITE: 41
+[0 00:02:10.359] Ended by: peer GAME_END
+[0 00:02:13.797] 
+[0 00:02:13.797] COM game session closed.
+[0 00:02:13.797] Normal panel operation restored.
